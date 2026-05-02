@@ -1,2 +1,5 @@
-This is the Home of my Custom EMD Diesels. Established in 1992 for Rebuilding old Windowsoft Railways EMD Units into Newer and More Powerful ELW Units.
-For Rebuilding Services, Contact Me.
+![alt](https://cdn.discordapp.com/attachments/1162179612852363358/1500060954099056640/ELW_logo.png?ex=69f71021&is=69f5bea1&hm=d9b0a310afb6b06f632a5849eb1c14f776e0722323ac52d84bde5e5967d2cb29&)
+
+Where all of the big guns freighter & passenger live. Founded in 2008, Electric Locomotive Works specializes in rebuild Older Electro-Motive Diesel Division Locomotives to their respective Customer. But since 2013, They have began selling Their own special types of freighters & passenger units.
+
+Competing Directly with Maple & Rockies Railroad System (MARRS for short) in Passenger service. No competitors for Freight Service yet.
