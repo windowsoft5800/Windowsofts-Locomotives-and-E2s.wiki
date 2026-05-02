@@ -9,5 +9,5 @@ Competing Directly with Maple & Rockies Railroad System (MARRS for short) in Pas
 ***
 ## General Purpose
 * _GP19E_ 🛠
-* _GP26K_ 🛠
-* _[GP32X](https://github.com/windowsoft5800/Windowsofts-Locomotives-and-E2s/wiki/GP32X)_ 
+* _[GP26K](https://github.com/windowsoft5800/Windowsofts-Locomotives-and-E2s/wiki/GP26K)_ 
+* _[GP32X](https://github.com/windowsoft5800/Windowsofts-Locomotives-and-E2s/wiki/GP32X)_ 🛠
