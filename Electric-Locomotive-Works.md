@@ -11,3 +11,16 @@ Competing Directly with Maple & Rockies Railroad System (MARRS for short) in Pas
 * _GP19E_ 🛠
 * _[GP26K](https://github.com/windowsoft5800/Windowsofts-Locomotives-and-E2s/wiki/GP26K)_ 
 * _[GP32X](https://github.com/windowsoft5800/Windowsofts-Locomotives-and-E2s/wiki/GP32X)_ 🛠
+
+***
+## Special Duty _(Freighters)_
+* _SD19E_ 📃
+* _SD43M_ 🛠
+* _SD6041X_ 🛠
+* _ST60AC-T4_ 🛠
+
+***
+## Special Duty _(Passenger)_
+* _SD31P (Generation I)_ 
+* _SD31P (Generation II)_ 
+* _SDX31P_ 📃 / _SD31P_ / _SD30P_ / _SD29P_ / _SD28P_ (Generation III)
