@@ -14,7 +14,7 @@ Competing Directly with Maple & Rockies Railroad System (MARRS for short) in Pas
 
 ***
 ## Special Duty _(Freighters)_
-* _SD19E_ 📃
+* _[SD19E](https://github.com/windowsoft5800/Windowsofts-Locomotives-and-E2s/wiki/SD19E)_ 📃
 * _SD43M_ 🛠
 * _SD6041X_ 🛠
 * _ST60AC-T4_ 🛠
