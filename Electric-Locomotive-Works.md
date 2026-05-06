@@ -21,6 +21,5 @@ Competing Directly with Maple & Rockies Railroad System (MARRS for short) in Pas
 
 ***
 ## Special Duty _(Passenger)_
-* _SD31P_ (Generation I)
-* _SD31P_ (Generation II)
+* _SD31P_ (Generation I & Generation II)
 * _SDX31P_ 📃 / _SD31P_ / _SD30P_ / _SD29P_ / _SD28P_ (Generation III)
