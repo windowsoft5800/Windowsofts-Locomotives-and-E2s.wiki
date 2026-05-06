@@ -2,7 +2,7 @@
 
 Where all of the big guns freighter & passenger live. Founded in 2008, Electric Locomotive Works specializes in rebuild Older Electro-Motive Diesel Division Locomotives to their respective Customer. But since 2013, They have began selling Their own special types of freighters & passenger units.
 
-Competing Directly with Maple & Rockies Railroad System (MARRS for short) in Passenger service. No competitors for Freight Service yet.
+Competing Directly with Maple and Rockies Locomotive Electrical Works (MARLEW for short) in Passenger service. No competitors for Freight Service yet.
 
 🛠 Indicates a rebuild.
 
