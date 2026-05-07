@@ -18,7 +18,7 @@ Competing Directly with Maple and Rockies Locomotive Electrical Works (MARLEW fo
 ***
 ## Special Duty _(Freighters)_
 * _[SD19E](https://github.com/windowsoft5800/Windowsofts-Locomotives-and-E2s/wiki/SD19E)_ 📃
-* _SD43M_ 🛠
+* _[SD43M](https://github.com/windowsoft5800/Windowsofts-Locomotives-and-E2s/wiki/SD43M)_ 🛠
 * _SD6041X_ 🛠
 * _ST60AC-T4_ 
 
