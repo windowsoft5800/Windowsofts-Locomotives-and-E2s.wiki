@@ -1,5 +1,5 @@
 
-<img width="1920" height="1080" alt="408A731" src="https://github.com/user-attachments/assets/808ee1d2-e85c-42c9-9865-e358c4d4ccbf" />
+<img width="1920" height="540" alt="408A731" src="https://github.com/user-attachments/assets/808ee1d2-e85c-42c9-9865-e358c4d4ccbf" />
 
 _* A Pacific Eastern Railroad SD43M #1263 Departs derrickson. November 11th, 2023. Photo Credit © Windowsoft⁵⁸_
 
