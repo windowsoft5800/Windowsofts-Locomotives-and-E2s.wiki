@@ -1,4 +1,4 @@
-![alt](https://media.discordapp.net/attachments/1044498999232696320/1489301577423393020/poster-26-04-02_12-28-13_6.png?ex=69f6cfed&is=69f57e6d&hm=1845828f6b3e66c6825eded33d8d57258db3059392cc86ebc0240d9623f709d5&=&format=webp&quality=lossless&width=1536&height=864)
+<img width="1920" height="540" alt="poster-26-04-02_12-28-13_6" src="https://github.com/user-attachments/assets/0363798b-1280-4db8-b38e-6257ffbcf94f" />
 * _Electric Locomotive Works GP26K #3163 Heading uphill, April 2nd, 2026._
 
 The GP26K Is a four-axle made after their exclusive shitbox that was the GP32X commissioned by WLCX in 2014, Electric Locomotive Works has taken a step further with the GP26K, with a prime mover that's not a cummins shitbox. What more could you ask for? This is a Mid-ranged switcher that can do quite a bit compared to modern four-axle locomotives like the GP38 & GP39.
