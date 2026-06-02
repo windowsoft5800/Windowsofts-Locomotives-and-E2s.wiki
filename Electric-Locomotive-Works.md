@@ -1,4 +1,5 @@
-![alt](https://cdn.discordapp.com/attachments/1162179612852363358/1500060954099056640/ELW_logo.png?ex=69f71021&is=69f5bea1&hm=d9b0a310afb6b06f632a5849eb1c14f776e0722323ac52d84bde5e5967d2cb29&)
+
+<img width="537" height="192" alt="ELW logo" src="https://github.com/user-attachments/assets/20f79822-a50a-4d38-879d-ba0734d7b047" />
 
 Where all of the big guns freighter & passenger live. Founded in 2008, Electric Locomotive Works specializes in rebuild Older Electro-Motive Diesel Division Locomotives to their respective Customer. But since 2013, They have began selling Their own special types of freighters & passenger units.
 
