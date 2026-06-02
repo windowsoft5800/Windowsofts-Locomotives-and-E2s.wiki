@@ -1,4 +1,4 @@
-![alt](https://cdn.discordapp.com/attachments/1162179612852363358/1501643603817271336/image.png?ex=69fcd216&is=69fb8096&hm=7d6ae76ae7dd2c77f2a9d8964a839de3a6a103968029f1ff865a43695598f97c&&)
+<img width="1920" height="480" alt="gp19e" src="https://github.com/user-attachments/assets/704b468d-2b07-4f17-873b-e18527d97b0c" />
 _* A Pacific Eastern Railroad GP19E in storage. This unit is now with SGRM as of Feburary 8th, 2025. Photo Credit © Windowsoft⁵⁸_
 
 The GP19E were Rebuilt GP9s produced for the Pacific Eastern railroad between 2018, and 2020. Only 18 GP9s were rebuilt with modern electrical systems, a stronger V8 710 prime mover, while giving it an odd nose configuration similar to Western Maryland's GP9s. As of 2026, the locomotive only has 3 operational units, all of them now belong to the **Sunset Gulch Railway Museum**.
