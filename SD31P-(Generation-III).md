@@ -31,17 +31,17 @@ The SD31P Generation III Is still available for purchase until two months after 
 | Transition Mode | Automatic, no selector |
 | Transition Groups | 2, 1 |
 | Transition Shunts | 2, 1 |
-| Traction Control | Electronic Traction Control (1) |
-| Dynamic Braking (DB) Mode | Electric Blowers (1) |
+| Traction Control | Electronic Traction Control |
+| Dynamic Braking (DB) Mode | Electric Blowers |
 | DB Max Current | 760A |
 | DB Max Continuous Current | 760A  |
 | Blended Braking | No  |
 ***
 | Miscellaneous | - |
 | :--- | :--- |
-| Head End Power | Yes (2) |
-| HEP Consumption | 700 HP (2) |
-| HEP Stand By/Run Mode | N2, N4 (2) |
+| Head End Power | Yes (1) |
+| HEP Consumption | 700 HP (1) |
+| HEP Stand By/Run Mode | N2, N4 (1) |
 | Traction Motor Type | 2A/Tick |
 | TM Overload Protection | N/A |
 | Transition Mode | Manual Primer, Manual Start |
@@ -52,6 +52,4 @@ The SD31P Generation III Is still available for purchase until two months after 
 ## Notes
 ⚠️: Not verified or educated guess
 
-(1): Pre-April 2026 Models were equipped with mechanical blowers & APR + Sand.
-
-(2): Post-April 2026 models came with HEP, Montreal Express being the only operator with HEP models.
+(1): Post-April 2026 models came with HEP, Montreal Express being the only operator with HEP models.
