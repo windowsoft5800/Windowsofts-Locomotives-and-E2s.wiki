@@ -1,6 +1,6 @@
 <img width="1920" height="540" alt="20260503191426_1" src="https://github.com/user-attachments/assets/5bcab85a-847f-4dff-adb6-07ccbea1248a" />
 
-_* A Montreal Atlantic SD31P crossing the bridge near wolfram, June 2nd, 2026._
+_* A Montreal Express SD31P Stopped at redwall station, June 2nd, 2026._
 
 "What's this? Flared Radiators, and a V16 710? Take my money, damn it!" The third generation of the SD31P Series started to really throw competition at MARLEW. This was the first passenger unit that could perform better than some of MARLEW's previous generation units, and go toe-to-toe with some of their current generation units. Electric Locomotive Works caught up in the passenger market for their units, making the SD31P their best selling locomotive, With Montreal Express (a subsidiary of Montreal Atlantic) ordered 19 SD31. This is ELW's best offering for Generation III, the SD31P would soon follow up with cousins the SD30P, and SD29P, and starting in Q3 of 2026, the SD28P.
 
