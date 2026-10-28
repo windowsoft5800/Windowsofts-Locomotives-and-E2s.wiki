@@ -12,6 +12,7 @@ _* Montreal Express #6114 awaiting to be transferred from Rockfort Terminal to E
 
 As of June 11th, 2026. The SD31P had it's first fatal accident. Montreal Express #6114 was severely damaged. But was repaired as of June 13th 2026.
 
+The production of the SD31P-3 has finished as of October 10th, 2026.
 
 ## Technical Specifications
 ***
