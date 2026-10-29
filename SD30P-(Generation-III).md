@@ -1,4 +1,4 @@
-<img width="1920" height="640" alt="20260503191426_1" src="https://media.discordapp.net/attachments/1167553675728793691/1564825606905012304/image.png?ex=6ae355a9&is=6ae20429&hm=ff7dacd3db62f70ca7f24c09ef3bc7780c3eae648c6d6bf2e11271c15b72b683&=&format=webp&quality=lossless&width=1536&height=864" />
+<img width="1920" height="440" alt="20260503191426_1" src="https://media.discordapp.net/attachments/1167553675728793691/1564825606905012304/image.png?ex=6ae355a9&is=6ae20429&hm=ff7dacd3db62f70ca7f24c09ef3bc7780c3eae648c6d6bf2e11271c15b72b683&=&format=webp&quality=lossless&width=1536&height=864" />
 
 _* A Demonstrator SD30P Idle outside of ELW's Wolfram Shops, April 11th, 2026._
 
