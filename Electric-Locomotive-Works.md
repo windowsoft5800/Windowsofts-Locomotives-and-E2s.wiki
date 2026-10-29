@@ -26,4 +26,4 @@ Competing Directly with Maple and Rockies Locomotive Electrical Works (MARLEW fo
 ***
 ## Special Duty _(Passenger)_
 * _[SD31P (Generation I & Generation II)](https://github.com/windowsoft5800/Windowsofts-Locomotives-and-E2s/wiki/SD31P-(Generation-I-&-Generation-II))_
-* _[SDX31P](https://github.com/windowsoft5800/Windowsofts-Locomotives-and-E2s/wiki/SDX31P-(Generation-III))_ 📃 / _[SD31P](https://github.com/windowsoft5800/Windowsofts-Locomotives-and-E2s/wiki/SD31P-(Generation-III))_ / _SD30P_ / _SD29P_ / _SD28P_ (Generation III)
+* _[SDX31P](https://github.com/windowsoft5800/Windowsofts-Locomotives-and-E2s/wiki/SDX31P-(Generation-III))_ 📃 / _[SD31P](https://github.com/windowsoft5800/Windowsofts-Locomotives-and-E2s/wiki/SD31P-(Generation-III))_ / _[SD30P](https://github.com/windowsoft5800/Windowsofts-Locomotives-and-E2s/wiki/SD30P-(Generation-III))_ / _SD29P_ / _SD28P_ (Generation III)
