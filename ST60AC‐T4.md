@@ -5,6 +5,15 @@ _* A Montreal Atlantic ST60AC-T4 helping a Montreal Express [SD31P](https://gith
 The ST60AC-T4 is Electric Locomotive Works' First Tier 4 Locomotive, Going toe-to-toe with Progress Rail's SD70ACe-T4, and MARLEW's MK2 Fowarder.
 It was originally in collaboration with Windowsoft Railways to rebuild & modernize the SD60M Triclops with newer electronics, a better engine (that isn't a H piece of shit that died in a few years) ect. The first pre-orders were Cascadian Railways, Pacific Eastern Railroad, Montreal Atlantic, and Aperture Railways were the first of many to get their ST60s, following with more external customers outside the main four that helped bring the locomotive to life.
 
+<img width="1920" height="540" alt="image" src="https://github.com/user-attachments/assets/39088403-c652-4de6-9620-5ae0424ab45e" />
+
+_* A Cascadian Railways ST60AC-T4 In Storage for maintenance. July 8th, 2026. This is one of their famous Pre-Production units that they received from ELW Between July 2025 & January 2026._
+
+Cascadian Railways' Pre-Production ST60s utilize HT-Cs, Slightly outdated electronics from 2024, & is built on the SD60 frame. Still keeping the same horsepower, a similar look, ect. Only 29 of these were built for Cascadian Railways, ELW never offered HT-C as a truck option for the ST60 again. As of November 25th, 2026, All 29 Pre-Production ST60s are still in service in the region of Cascadia.
+
+
+
+
 <img width="1920" height="540" alt="ST60ac-t4 prototype" src="https://github.com/user-attachments/assets/f6745234-fec0-4870-9d21-9b9254b72be7" />
 
 _* A prototype of the ST60AC-T4 shown off by Windowsoft Railways, January 4th, 2024._
@@ -15,13 +24,13 @@ _* A prototype of the ST60AC-T4 shown off by Windowsoft Railways, January 4th, 2
 | :--- | :--- |
 | Engine | EMD V12-1010J |
 | Power Output | 4400 |
-| Truck Type | HTC-R I |
+| Truck Type | HTC-R I (2)|
 | Axles | 6 |
 | Traction Motors | 6 |
 | Minimum Weight | 395,000lbs ⚠️ |
 | Maximum Weight** | 432,000lbs  |
 | Model Base Speed | 75mph |
-| Top Speed | 80mph |
+| Top Speed | 75, 80, 84, 89, or 93mph |
 
 ***
 | Electrical System | - |
@@ -56,3 +65,4 @@ _* A prototype of the ST60AC-T4 shown off by Windowsoft Railways, January 4th, 2
 ⚠️: Not verified or educated guess
 
 (1) AC electrical gear is three-phase. Value shown here is for a single phase; the value used by RLC PT2 should be 3 times the value shown.
+(2) Pre-Production ST60s came with HT-Cs.
