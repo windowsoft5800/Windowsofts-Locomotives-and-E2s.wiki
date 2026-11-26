@@ -65,4 +65,5 @@ _* A prototype of the ST60AC-T4 shown off by Windowsoft Railways, January 4th, 2
 ⚠️: Not verified or educated guess
 
 (1) AC electrical gear is three-phase. Value shown here is for a single phase; the value used by RLC PT2 should be 3 times the value shown.
+
 (2) Pre-Production ST60s came with HT-Cs.
