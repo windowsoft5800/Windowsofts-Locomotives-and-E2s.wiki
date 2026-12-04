@@ -2,9 +2,9 @@
 
 _* A freshly painted Ayer Torrington & Maryland SD29P leaving ELW's Blackrock Shops, October 28th, 2026._
 
-"The most successful" The SD29P was also introduced with Generation III's release on January 19th, 2026. It originally started as just being an SDP40 on a SD40-2 frame in disguise, but had it's engine replaced later in development & uprated from 3000HP to 3300HP V16-645E3C with an Air Starter, making it sound badass while starting up. As of 10/28/2026, the SD29P has sold Twenty-six SD29P-3s, 13 from Mitcham & Northwestern, and the other 13 from Ayer Torrington & Maryland. Although the Fourth Generation SD29P
+"The most successful" The SD29P was also introduced with Generation III's release on January 19th, 2026. It originally started as just being an SDP40 on a SD40-2 frame in disguise, but had it's engine replaced later in development & uprated from 3000HP to 3300HP V16-645E3C with an Air Starter, making it sound badass while starting up. As of 12/04/2026, the SD29P has sold Thirty-six SD29P-3s, 13 from Mitcham & Northwestern, another 13 from Ayer Torrington & Maryland, and 10 from Aperture Railways. Although the Fourth Generation SD29P hasn't been selling well.
 
-The production of the SD29P-3 is intended to continue until December 7th, 2026.
+The production of the SD29P-3 has finished as of December 4th, 2026. With the last 10 going to Aperture Railways.
 
 
 ## Technical Specifications
